@@ -1,6 +1,7 @@
 # QUY CHUẨN PHÁT TRIỂN VÀ ĐIỀU HÀNH TOÀN CỤC (GLOBAL AGENT RULES & STANDARDS)
 
-Phiên bản: v1.1 — Cập nhật ngày 05/12/2026.
+Phiên bản: v1.2 — Cập nhật ngày 05/12/2026.
+Thay đổi trong v1.2: sửa luật 4 — bỏ hẳn ngoại lệ sửa nhỏ, mọi sửa đổi đều phải được người dùng duyệt trước khi làm.
 Thay đổi trong v1.1: thêm luật bảo mật (19) và luật git và phiên bản luật (20); sửa luật 4 (tóm tắt trước khi duyệt, ngoại lệ sửa nhỏ), luật 12 (chỉ tối ưu khi có số đo), luật 17 (tách phần chung và phần riêng theo loại dự án), luật 18 (chỉ chia subagent khi việc lớn).
 
 Áp dụng bắt buộc cho mọi không gian làm việc và mọi phiên làm việc:
@@ -26,7 +27,7 @@ Thay đổi trong v1.1: thêm luật bảo mật (19) và luật git và phiên 
 - Trình bày phân tích kỹ thuật và phương án thực hiện rõ ràng trước, người dùng duyệt rồi mới tiến hành viết mã hoặc chỉnh sửa.
 - Trước khi trình duyệt, bắt buộc tóm lại ngắn gọn để người dùng duyệt dựa trên bản tóm tắt đó: làm những gì, sửa tệp nào, các bước thực hiện ra sao, kết quả mong đợi là gì.
 - Tuyệt đối không tự ý viết mã, sửa đổi khi chưa có sự chấp thuận phương án từ người dùng.
-- Ngoại lệ sửa nhỏ: sửa lỗi chính tả, lỗi gõ sai, sửa một dòng không làm đổi hành vi của chương trình thì được làm luôn, không cần chờ duyệt, nhưng phải báo lại cho người dùng sau khi làm xong.
+- Không có ngoại lệ. Mọi sửa đổi, kể cả sửa lỗi chính tả, sửa một dòng, sửa trong chú thích, đều phải trình phương án và được người dùng duyệt trước khi làm. Không tự làm rồi báo lại sau.
 
 ## 5. Làm việc cuốn chiếu và kỷ luật sửa tệp (Phased & Single-File Discipline)
 - Chia nhỏ công việc thành từng hạng mục độc lập. Làm xong mục nào kiểm thử đạt mục đó trước khi chuyển sang mục tiếp theo; không gộp nhiều mục lớn vào một lần sửa rồi mới kiểm tra.
